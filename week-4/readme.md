@@ -1,7 +1,5 @@
 Roll B  - Kliendigruppide analüüs
 
-Segmenteerin kliendid kulutuse järgi (VIP/Regular/Uus), leian TOP kliendid ja koostan kliendiprofiili kokkuvõtte
-
 Kliendibaas (kokku 2551 klienti):
 VIP kliente (üle 1000 €): 936 klienti (keskmine käive 1952,63 €)
 
@@ -20,8 +18,6 @@ Suurim üllatus: Suurimad tippkliendid asuvad väljaspool Tallinna
 Soovitus tegevusteks: Suunata põhiline turundus- ja lojaalsusfookus Tallinna ja Tartusse, kus asub valdav enamus kliendibaasist. Lisaks luua personaalne VIP-programm tippklientide hoidmiseks ka Tartus ja Pärnus.
 
 Puuduvad andmed: Ostude ajaline mõõde (viimase ostu kuupäev): Praegu on „uus“ klient määratletud vaid väikese kogukäibe järgi (kuni 500 €), kuid puudub teadmine, kas tegu on värske liitujaga või kliendiga, kes tegi ühe ostu aasta tagasi ja on tegelikult lahkunud
-
-Kasumimarginaal ja tagastuste määr: Teame vaid kogukäivet, kuid mitte tegelikku kasumlikkust – suurima käibega VIP-klient võib osta ainult allahinnatud kaupu või suure osa tellimustest tagastada.
 
 Klientide koondstatistika:
    
