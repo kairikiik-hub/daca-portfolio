@@ -14,5 +14,11 @@ Segmenteerin kliendid kulutuse järgi (VIP/Regular/Uus), leian TOP kliendid ja k
 | :--- | :---: | ---: |
 | VIP (kogukäive > 1000) |Tallinn (366) | Tartu (192)|
 | Regular (kogukäive > 250) | Tallinn (505) | Tartu (250) |
-| Uus | Tallinn (136) | Tartu(83)|
+| Uus | Tallinn (136) | Tartu (83)|
+
+|Linn |Linna Top 1 vip klient (kogukäive) | Linna Top 2 vip klient (kogukäive) |
+| :--- | :---: | ---: |
+| Tallinn |Kevin Org (23467.13) | Anu Kuusik (21626.10)|
+| Tartu | Tiina Pärn (27668.02) | Erkki Ilves (22942.42)|
+| Pärnu | Priit Rand (26286.10) | Laura Tammik (23385.82)|
 
