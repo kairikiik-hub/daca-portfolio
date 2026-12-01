@@ -3,14 +3,15 @@ Roll B  - Kliendigruppide analüüs
 Segmenteerin kliendid kulutuse järgi (VIP/Regular/Uus), leian TOP kliendid ja koostan kliendiprofiili kokkuvõtte
 
 Kliendibaas (kokku 2551 klienti):
-
-    VIP kliente (üle 1000 €): 936 klienti (keskmine käive 1952,63 €)
+VIP kliente (üle 1000 €): 936 klienti (keskmine käive 1952,63 €)
 
     Regular (501–1000 €): 786 klienti (keskmine käive 739,53 €)
 
     Uus (kuni 500 €): 829 klienti (keskmine käive 257,90 €)
 
     Enamik vip kliente koondub Tallinnasse (366) ja Tartusse (192)
+
+    
 
 Tippklientide hoidmine: Kuigi arvuliselt on enim VIP-e Tallinnas, teevad suurimaid üksikkäibeid Tartu (Tiina Pärn – 27 668,02 €) ja Pärnu (Priit Rand – 26 286,10 €) kliendid, kellele tasub pakkuda personaalseid lojaalsussoodustusi.
 
