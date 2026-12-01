@@ -17,6 +17,8 @@ Sql fail + tulemuste screenshot + inventuuri soovitused
 
 **3. Puudujääk**- Meil puudus info, kui palju nendest enim müüdud toodetest hiljem tagastati.
 
+Link grupitööle: https://docs.google.com/presentation/d/1_Ft9nK9J098MdFqELLU8sawzKJsgkvK8X-9ry-ssxhU/edit?slide=id.slide_3#slide=id.slide_3
+
 
 
 Näited päringutest:
