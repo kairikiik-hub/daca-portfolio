@@ -4,7 +4,7 @@ Segmenteerin kliendid kulutuse järgi (VIP/Regular/Uus), leian TOP kliendid ja k
 
 3. Klientide koondstatistika:
    
-|Kategooria | Leitud probleeme | Kirjeldus |
+|Segment | Klientide arv | Keskmine käive |
 | :--- | :---: | ---: |
 | VIP (kogukäive > 1000) | 936 | 1952.63|
 | Regular (kogukäive > 250) | 1254 | 602.62 |
