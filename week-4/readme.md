@@ -19,6 +19,8 @@ Soovitus tegevusteks: Suunata põhiline turundus- ja lojaalsusfookus Tallinna ja
 
 Puuduvad andmed: Ostude ajaline mõõde (viimase ostu kuupäev): Praegu on „uus“ klient määratletud vaid väikese kogukäibe järgi (kuni 500 €), kuid puudub teadmine, kas tegu on värske liitujaga või kliendiga, kes tegi ühe ostu aasta tagasi ja on tegelikult lahkunud
 
+Link grupitööle: https://docs.google.com/presentation/d/17S_SlFMHLkdP9WDCvp0PpUBJwO9S7kaaCtvrri3pVv4/edit?slide=id.p2#slide=id.p2
+
 Klientide koondstatistika:
    
 |Segment | Klientide arv | Keskmine käive |
