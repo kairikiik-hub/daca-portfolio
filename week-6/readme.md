@@ -2,7 +2,7 @@
  
 **Live demo:** [Ava dashboard]([https://app.powerbi.com/view?r=...](https://app.powerbi.com/links/CJx5WfMON3?ctid=6d356317-0d04-4abc-b6b6-8c9773885bb0&pbi_source=linkShare))
  
-![Dashboard ekraanipilt](images/dashboard_screenshot.png)
+![Dashboard ekraanipilt](images/Dashboard_screenshot.png)
  
 ### Peamised leiud
 - Kogu müügitulu: €305K (+15% YoY kasv)
