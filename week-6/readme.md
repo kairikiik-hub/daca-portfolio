@@ -2,7 +2,7 @@
  
 **Live demo:** [Ava dashboard](https://app.powerbi.com/links/s6P3fgVuZ5?ctid=6d356317-0d04-4abc-b6b6-8c9773885bb0&pbi_source=linkShare)
  
-![Dashboard ekraanipilt](images/UrbanStyle_e-poe_tulemuslikus_Roll_D.png)
+![Dashboard ekraanipilt](week-6/images/UrbanStyle_e-poe_tulemuslikus_Roll_D.png)
  
 ### Peamised leiud
 - Kogu müügitulu: €305K (+15% YoY kasv)
